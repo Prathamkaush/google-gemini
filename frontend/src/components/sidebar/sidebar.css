@@ -1,0 +1,146 @@
+.Sidebar {
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #f0f4f9;
+  padding: 20px 10px;
+  box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+  flex-shrink: 0;
+}
+
+.bottom-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 20px;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.Sidebar img {
+  width: 20px;
+}
+
+.Sidebar .menu {
+  display: block;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.bottom-item:hover {
+  background-color: #e0e7ef;
+}
+
+.bottom-item img {
+  width: 24px;
+  height: 24px;
+}
+
+.Sidebar .new-chat {
+  margin-top: 40px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 15px;
+  background-color: #e6eaf1;
+  border-radius: 50px;
+  font-size: 14px;
+  color: gray;
+  cursor: pointer;
+}
+
+/* Recent Prompts Section */
+.Sidebar .recent {
+  display: flex;
+  flex-direction: column;
+  animation: fadeIn 1.5s;
+  
+  /* Show only 5 recent prompts, scroll for more */
+  max-height: calc(5 * 60px + 20px); /* 5 entries * 60px + padding */
+  overflow-y: auto;
+  overflow-x: hidden; /* prevent horizontal scroll */
+  padding-right: 5px;
+   scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE 10+ */
+}
+
+.Sidebar .recent::-webkit-scrollbar {
+  display: none;
+}
+
+.Sidebar .recent::-webkit-scrollbar-thumb {
+  background-color: rgba(0,0,0,0.2);
+  border-radius: 3px;
+}
+
+.Sidebar .recent::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.Sidebar .recent-title {
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+
+.Sidebar .recent-entry {
+  display: flex;
+  align-items: center; /* center vertically */
+  justify-content: space-between; /* push trash to right */
+  gap: 10px;
+  padding: 10px;
+  border-radius: 50px;
+  color: #282828;
+  cursor: pointer;
+  height: 60px; /* consistent height */
+  box-sizing: border-box;
+}
+
+.Sidebar .recent-entry:hover {
+  background-color: #e2e6eb;
+}
+
+/* Container for message icon + text */
+.Sidebar .recent-entry .recent-text {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1; /* take all space except trash */
+}
+
+/* Trash icon styling */
+.Sidebar .recent-entry .trash {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 50%;
+  transition: background 0.2s;
+}
+
+.Sidebar .recent-entry .trash:hover {
+  background-color: #ffcccc;
+}
+
+.Sidebar .recent-entry .trash img {
+  width: 18px;
+  height: 18px;
+}
+
+.Sidebar .bottom {
+  display: flex;
+  flex-direction: column;
+}
+
+.Sidebar .bottom-item {
+  padding-right: 10px;
+  cursor: pointer;
+}
+
+
+@media (max-width:800px){
+  .Sidebar {
+    display: none;
+  }
+}

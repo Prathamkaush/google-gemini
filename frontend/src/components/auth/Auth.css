@@ -1,0 +1,145 @@
+.auth-container {
+position: relative;
+box-sizing: border-box;  
+ background-color: #f0f4f9;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  padding: 20px;
+  width: 100%;
+}
+
+.auth-container h2 {
+  color: #282828;
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 28px;
+  letter-spacing: 1px;
+}
+
+.auth-container form {
+  background: #ffffff;
+  padding: 40px 35px;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 380px;
+  transition: all 0.3s ease;
+}
+
+.auth-container input {
+  margin: 10px 0;
+  padding: 12px 15px;
+  border: 1px solid #dce3eb;
+  border-radius: 10px;
+  font-size: 15px;
+  color: #282828;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.auth-container input:focus {
+  border-color: #a0b8e0;
+  box-shadow: 0 0 0 3px rgba(160, 184, 224, 0.3);
+}
+
+.auth-container button {
+  margin-top: 20px;
+  padding: 12px;
+  background: #a0b8e0;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.auth-container button:hover {
+  background: #88a5d3;
+  box-shadow: 0 4px 8px rgba(136, 165, 211, 0.3);
+}
+
+.auth-container p {
+  text-align: center;
+  margin-top: 20px;
+  color: #555;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.auth-container p:hover {
+  color: #000;
+  text-decoration: underline;
+  transform: scale(1.03);
+}
+
+/* Password field styling */
+.password-field {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+
+.password-field input {
+  width: 100%;
+  padding-right: 40px; /* space for icon */
+}
+
+.toggle-password {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 18px;
+  user-select: none;
+  opacity: 0.7;
+  transition: 0.2s ease;
+}
+
+.toggle-password:hover {
+  opacity: 1;
+}
+
+
+
+
+@media (max-width: 600px) {
+  .auth-container {
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    width: 100vw;  /* ✅ ensures full viewport width */
+    height: 100vh; /* ✅ ensures full height, keeps centered */
+    overflow: hidden; /* ✅ prevents horizontal scroll */
+  }
+
+  .auth-container form {
+    width: 90%;       /* ✅ keeps form nicely scaled */
+    max-width: 320px; /* ✅ limits expansion */
+    padding: 25px 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  }
+
+  .auth-container h2 {
+    font-size: 22px;
+  }
+
+  .auth-container input {
+    font-size: 14px;
+    padding: 10px 12px;
+  }
+
+  .auth-container button {
+    font-size: 15px;
+    padding: 10px;
+  }
+}
+
